@@ -7,7 +7,7 @@
 বাংলাদেশের জনপ্রিয় ঔষধের এমআরপি (প্রতি পিস, প্রতি পাতা ও প্রতি বক্স), ফুড সাপ্লিমেন্ট, বিদেশি ঔষধ, ৬৪ জেলার সরকারি-বেসরকারি হাসপাতাল, ডাক্তারদের তথ্য ও ভিজিট ফি এবং শীর্ষ ফার্মাসিউটিক্যাল কোম্পানির পরিচিতি নিয়ে তৈরি অ্যান্ড্রয়েড অ্যাপ ও ওয়েব পোর্টাল।
 
 ## সরাসরি ডাউনলোড ও লাইভ লিংক
-- **Android APK ডাউনলোড (v1.0.0, 48 MB):** https://github.com/sksaadi1/sheikh-sadi-pharmacy/releases/download/v1.0.0/sheikh-sadi-pharmacy.apk
+- **Android APK ডাউনলোড (v1.0.0, 48 MB):** https://sksaadi1.github.io/sheikh-sadi-pharmacy/sheikh-sadi-pharmacy.apk
 - **লাইভ ওয়েব অ্যাপ / পোর্টাল:** https://sksaadi1.github.io/sheikh-sadi-pharmacy/
 
 ## মূল ফিচারসমূহ
