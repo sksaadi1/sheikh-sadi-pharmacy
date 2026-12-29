@@ -1,0 +1,12 @@
+{
+  "name": "শেখ-সাদী ফার্মেসি — Sheikh-Sadi Pharmacy",
+  "short_name": "শেখ-সাদী ফার্মেসি",
+  "start_url": "/sheikh-sadi-pharmacy/",
+  "display": "standalone",
+  "background_color": "#F3F8F4",
+  "theme_color": "#006B1B",
+  "lang": "bn",
+  "icons": [
+    {"src": "images/launcher_icon.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
